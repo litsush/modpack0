@@ -6,8 +6,8 @@ hash = "79de372a05dde6ee4f23ced936835dbd9d43b64ba61ae1990cb0e59dce460e6a"
 metafile = true
 
 [[files]]
-file = "mods/fineblocks-1.0.0.jar"
-hash = "dcbc5322336cf05042bb2f112334e9175edac66f2a32d194a6012194dc3aba32"
+file = "mods/fineblocks-1.1.0.jar"
+hash = "902582491a1a6d558903afc4212d2295c31fc71afae5300aa053dbf5fb9289aa"
 
 [[files]]
 file = "mods/flightbrake-1.0.0.jar"

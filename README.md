@@ -23,8 +23,10 @@ Craft a **Chisel** (iron ingot + stick, diagonal) or grab it from the Tools tab 
 
 - **Left-click** a block: carve away cells. Plain full blocks (stone, planks, logs, glass…) turn into fine blocks automatically.
 - **Right-click** with a block in your **offhand**: add cells of that block against the face you click.
-- **Right-click in the air**: brush size 1 → 2 → 4 cells.
-- **Sneak + right-click in the air**: switch between the 16×16×16 and 8×8×8 grid.
+- **V**: switch between the 8×8×8 (default) and 16×16×16 grid.
+- **B**: cycle brush size 1 → 2 → 4 cells.
+
+Both keys can be rebound under **Options → Controls → Key Binds → Fine Blocks**.
 
 Fine blocks render as normal terrain, so they work with Sodium and Iris shaders.
 
