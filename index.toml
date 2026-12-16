@@ -14,10 +14,15 @@ file = "mods/flightbrake-1.0.0.jar"
 hash = "6c10a262ad5ce5d8e588a124214c4c10fc59717fa9dd9950aafbbfa878f5c99e"
 
 [[files]]
+file = "mods/iris.pw.toml"
+hash = "6577d3d37ef8fe58587cb9e79216e2c2b6ffb0b8d78e09ee36d1271e7c97984c"
+metafile = true
+
+[[files]]
 file = "mods/mind-palace-0.15.0.jar"
 hash = "f3e416db205f77ba89322acfb0b29aedf84602a0ec74de0319ae8c97c2c1ef8e"
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "0bf314c578473659bd89915114cac8e60994988f405218726a48d35b06e9316c"
+hash = "4efa5c428c12487bd6da07d525fb19af4f33ea3adf9bec94a0dedc8f77a08550"
 metafile = true

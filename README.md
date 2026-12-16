@@ -1,6 +1,6 @@
 # Mind Palace modpack
 
-Minecraft 26.3 + Fabric, with Mind Palace (Locus blocks that open Obsidian notes), Flight Brake (creative flight stops when you let go of the movement keys), Fine Blocks (carve and build blocks out of tiny cells), Fabric API, and Sodium.
+Minecraft 26.3 + Fabric, with Mind Palace (Locus blocks that open Obsidian notes), Flight Brake (creative flight stops when you let go of the movement keys), Fine Blocks (carve and build blocks out of tiny cells), Fabric API, Sodium, and Iris (shaders).
 Mods auto-update every time you hit Play.
 
 ## Install (Prism Launcher)
@@ -12,6 +12,10 @@ Mods auto-update every time you hit Play.
 2. Hit **Play**. A small window downloads/updates the mods, then the game starts.
 3. Set your Obsidian vault name in `config/mindpalace.properties` (created on first launch; defaults to `Main`).
    A Locus opens the note with its name *in your vault* — so you need the same notes for them to open.
+
+## Shaders
+
+Iris is included. Drop a shader pack zip (e.g. [Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined)) into the instance's `shaderpacks` folder, then pick it under **Options → Video Settings → Shader Packs**.
 
 ## Fine Blocks
 
