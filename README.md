@@ -28,6 +28,8 @@ Craft a **Chisel** (iron ingot + stick, diagonal) or grab it from the Tools tab 
 
 Both keys can be rebound under **Options → Controls → Key Binds → Fine Blocks**.
 
+**Saving designs (creative only):** middle-click a fine block, type a name, press Enter. You get it as a named item, and it's saved to your Fine Blocks creative tab and creative search in every world. Saving again under the same name replaces it.
+
 Fine blocks render as normal terrain, so they work with Sodium and Iris shaders.
 
 ## Updating
