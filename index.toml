@@ -6,12 +6,14 @@ hash = "79de372a05dde6ee4f23ced936835dbd9d43b64ba61ae1990cb0e59dce460e6a"
 metafile = true
 
 [[files]]
-file = "mods/fineblocks-1.4.0.jar"
-hash = "b5ef2b04377ce767879f2718cc39d8a98c526264e77915f0948ccf3e44f99680"
+file = "mods/fineblocks.pw.toml"
+hash = "9974847509dbbb3e6bbd1708b8af3ab1d4b32b8adccfa39c3dffb6ce21ee4398"
+metafile = true
 
 [[files]]
-file = "mods/flightbrake-1.0.0.jar"
-hash = "6c10a262ad5ce5d8e588a124214c4c10fc59717fa9dd9950aafbbfa878f5c99e"
+file = "mods/flightbrake.pw.toml"
+hash = "5a99183237841da600f88028ae042ad6b7fc1b40da60f2be418d3bb93d564dc3"
+metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"

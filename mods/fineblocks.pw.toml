@@ -1,0 +1,8 @@
+name = "Fine Blocks"
+filename = "fineblocks-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/litsush/fineblocks/releases/download/v1.4.0/fineblocks-1.4.0.jar"
+hash-format = "sha256"
+hash = "784a7a82138d3ec1d3e31fc28da09ba11e9ef72161e285bc00e22d41d9be9097"

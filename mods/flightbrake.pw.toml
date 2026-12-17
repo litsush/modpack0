@@ -1,0 +1,8 @@
+name = "Flight Brake"
+filename = "flightbrake-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://github.com/litsush/flightbrake/releases/download/v1.0.0/flightbrake-1.0.0.jar"
+hash-format = "sha256"
+hash = "2e6297ab0282cf5765d9b4bd19226e0f7f5f3acf11cec2003c090fb776c1a5c8"
