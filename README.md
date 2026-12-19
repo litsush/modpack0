@@ -17,6 +17,12 @@ Mods auto-update every time you hit Play.
 
 Iris is included. Drop a shader pack zip (e.g. [Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined)) into the instance's `shaderpacks` folder, then pick it under **Options → Video Settings → Shader Packs**.
 
+## Tape Measure
+
+Find the **Tape Measure** in Tools & Utilities or craft one with an iron ingot, string, and yellow dye in any arrangement.
+
+Hold it in your main hand and left-click the first block. Aim at the second block to preview the distance between block centers and the X × Y × Z dimensions including both blocks. Left-click again to lock the result. A third click or switching items clears it. **M** also works while holding the tape.
+
 ## Fine Blocks
 
 Craft a **Chisel** (iron ingot + stick, diagonal) or grab it from the Tools tab in creative.
